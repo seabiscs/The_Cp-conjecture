@@ -1,4 +1,4 @@
-\documentclass[11pt,reqno]{amsart}
+\documentclass[10pt,reqno]{amsart}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -98,6 +98,7 @@
 \newcommand{\sg}{\varsigma}
 \newcommand{\step}[2]{\smallskip\noindent\emph{Step #1: #2}}
 \newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\medintinrigo}{-\kern -,315cm\int}
 
 \allowdisplaybreaks[1]
 \emergencystretch=1.4em
@@ -504,7 +505,7 @@ holds whenever $u\in W^{1,p}(B_{2\ro})$ is $p$-harmonic in the ball $B_{2\ro}\su
 \end{proposition}
 \begin{proof} The proof is by contradiction and goes in six steps.
 
-\emph{Step 1: Scaling and approximation.} Let $B_{2\ro}\equiv B_{2\ro}(x_0)$. If the right-hand side of \rif{apriori} vanishes, then $u$ is constant and there is nothing to prove. Otherwise, with $E:=(\mint_{B_{2\ro}}\snr{Du}^p\dx)^{1/p}>0$, the function
+\emph{Step 1: Scaling and approximation.} Let $B_{2\ro}\equiv B_{2\ro}(x_0)$. If the right-hand side of \rif{apriori} vanishes, then $u$ is constant and there is nothing to prove. Otherwise, with $E:=(\medintinrigo_{B_{2\ro}}\snr{Du}^p\dx)^{1/p}>0$, the function
 $$
 x\mapsto \frac{u(x_0+2\ro x)-u(x_0)}{2\ro E}
 $$
